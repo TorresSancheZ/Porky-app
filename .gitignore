@@ -1,0 +1,8 @@
+.superpowers/
+*.xcodeproj
+.DS_Store
+SharedKit/.build/
+DerivedData/
+build/
+.swiftpm/
+*.xcuserstate
